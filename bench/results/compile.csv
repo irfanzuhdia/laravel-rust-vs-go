@@ -1,0 +1,12 @@
+rust,cold_dev,45.53
+rust,clean_dev,33.60
+rust,incr_dev,1.37
+rust,clean_release,133.76
+rust,incr_release,4.58
+rust,binary_mb,46.7
+go,cold_dev,22.48
+go,clean_dev,22.53
+go,incr_dev,0.74
+go,clean_release,20.08
+go,incr_release,0.29
+go,binary_mb,33.0
