@@ -1,0 +1,11 @@
+stack,round,startup_ms,idle_rss_mb
+rust,1,568,21.8
+go,1,268,24.3
+rust,2,31,21.7
+go,2,55,24.3
+rust,3,27,21.7
+go,3,27,24.2
+rust,4,26,21.7
+go,4,19,24.4
+rust,5,26,21.7
+go,5,29,24.3

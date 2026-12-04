@@ -45,7 +45,7 @@ hw() { system_profiler SPHardwareDataType 2>/dev/null | sed -n "s/^ *$1: //p"; }
   echo "| Build | \`cargo build --release\` (skeleton profile: opt-level 3, no LTO) | \`go build -trimpath -ldflags='-s -w'\` |"
   echo "| Allocator / GC | mimalloc (skeleton default) | Go GC, GOGC=${GOGC:-100 (default)} |"
   echo "| Runtime threads | Tokio multi-thread, one worker per core (default) | GOMAXPROCS=${GOMAXPROCS:-$(sysctl -n hw.ncpu) (default)} |"
-  echo "| APP_ENV / APP_DEBUG | production / false | production / false |"
+  echo "| APP_ENV / APP_DEBUG / APP_URL | production / false / http://127.0.0.1 | production / false / http://127.0.0.1 |"
   echo "| LOG_LEVEL | warning | warning |"
   echo "| Database / Redis | not used by benchmarked routes | not used by benchmarked routes |"
   echo
